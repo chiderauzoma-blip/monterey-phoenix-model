@@ -38,7 +38,7 @@ aircraft’s landing, and logs out.
 ## Run the model
 
 1. Open [MP-Firebird](https://firebird.nps.edu/).
-2. Copy the contents of `Human-Robot Teaming` into the editor.
+2. Copy the contents of `Human_Robot_Tracking.mp` into the editor.
 3. Set the run scope to `1` and run the model.
 4. Look for the trace in which the aircraft remains in a holding pattern
    after receiving no landing clearance.
